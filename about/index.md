@@ -1,8 +1,11 @@
+
 ---
 layout: default
 title: About Me
 permalink: /about/
 ---
+
+<div class="about-content">
 
 <h1>About Me</h1>
 
@@ -35,3 +38,5 @@ permalink: /about/
 <p class="about-motto">
   Collect. Document. Preserve.
 </p>
+
+</div>
